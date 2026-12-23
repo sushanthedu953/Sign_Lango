@@ -1,1 +1,1 @@
-https://github.com/harshbg/Sign-Language-Interpreter-using-Deep-Learning
+(https://github.com/sushanthedu953/Sign_Lango/tree/main)
